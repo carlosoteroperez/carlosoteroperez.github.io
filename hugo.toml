@@ -1,4 +1,5 @@
-baseURL = 'https://carlosoteroperez.github.io/'
+# baseURL = 'https://carlosoteroperez.github.io/'
+baseURL = '[https://carlosoteroperez.com/](https://carlosoteroperez.com/)'
 languageCode = 'es-CO'
 title = 'Carlos G. Otero | Autor e Ingeniero'
 theme = 'PaperMod'
